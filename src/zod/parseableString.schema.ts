@@ -2,10 +2,7 @@ import { z } from "zod";
 
 export const intParseableString = z
   .string({
-    errorMap: () => ({
-      message:
-        "equipmentId must be a string that is parseable into an integer",
-    }),
+    error: "equipmentId must be a string that is parseable into an integer",
   })
   .refine((s) => {
     try {

@@ -1,5 +1,5 @@
 import e, { Router } from "express";
-import { validateRequest } from "zod-express-middleware";
+import { validateRequest } from "../zod/validateRequest";
 import "express-async-errors";
 import { z } from "zod";
 import { prisma } from "../../prisma/db.setup";

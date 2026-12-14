@@ -1,7 +1,7 @@
 import { Router } from "express";
 import { prisma } from "../../prisma/db.setup";
 import "express-async-errors";
-import { validateRequest } from "zod-express-middleware";
+import { validateRequest } from "../zod/validateRequest";
 import { z } from "zod";
 import { intParseableString as intParseableString } from "../zod/parseableString.schema";
 import { authMiddleware } from "../auth-utils";
